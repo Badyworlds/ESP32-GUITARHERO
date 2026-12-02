@@ -1,0 +1,3 @@
+This project is ready‑made code for ESP32 with a description of the functions. I decided to create it because I have a non‑functional Guitar Hero for PS3 that I wanted to turn into a Bluetooth guitar for PC so I could play Guitar Hero via RPCS3. It creates a Bluetooth controller based on ESP32, which also has a battery charge tracking function and supports all the buttons of Guitar Hero Sunburst.
+
+Instruction: we need an ESP32 microcontroller; I used the ESP32 DOIT DEVKIT V1. The button outputs and the battery are labeled in the project; you just need to open it in Arduino IDE.
